@@ -1,0 +1,5 @@
+- `go get -u golang.org/x/tools/cmd/present`
+- `cd YOUR-REPO-DIR/YOUR-SLIDES`
+- `present`
+- open the proposed URL
+- PROFIT
